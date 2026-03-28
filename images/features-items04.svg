@@ -1,0 +1,21 @@
+<svg width="40" height="47" viewBox="0 0 40 47" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g filter="url(#filter0_d_1_69)">
+<rect x="4" width="31.0808" height="38.1825" rx="10" fill="url(#pattern0_1_69)" shape-rendering="crispEdges"/>
+</g>
+<defs>
+<filter id="filter0_d_1_69" x="0" y="0" width="39.0808" height="46.1826" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_69"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_69" result="shape"/>
+</filter>
+<pattern id="pattern0_1_69" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1_69" transform="matrix(0.0511872 0 0 0.0416667 -0.114246 0)"/>
+</pattern>
+<image id="image0_1_69" width="24" height="24" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAATtJREFUSEvNVdtxwzAMAzdJJ2kySeVJep1E7iRxJ6k3YQuFvCqObDPO+VLdJfyRCT4ASLDzkZ3zYxEgQY8A3gQ44O/Hmgb+6SV+9pBxrtAmABML8P6biACRMyjQtYBuABI0CZAjWad3FDj1kNKdnxuADvpt49iCMWTIaQ1At2T2bzLkquhWB7sDPDKiMUNeFkdkSyaDSM27jjGpXwMo1DQmRUFGJud3qyxK0NxDymUT2qtc9OBgjBQWkzJ+OP876DnKolLRtJq5eSXowTo+Rlh0rhRMIM70y9tnMgNiZHep6m5dB7sr2Sv0loM08iWPUz9qeRF9qCzOwOimbnqM7pxMeuWmNUGWvIhKnnXHVkf3LrlWMoFYJZdcKq86K2+E2bov/h8o2QW2Rckt3USezLCSW/t57qMf1MDitR/RcJAZbSfQjgAAAABJRU5ErkJggg=="/>
+</defs>
+</svg>

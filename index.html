@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Title -->
+    <title>Club Captain</title>
+    <!-- Fav Icon -->
+    <link rel="icon" href="images/favicon.ico">	
+    <!-- link of aos css -->
+	<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- tailwind css file -->
+    <link rel="stylesheet" href="src/output.css">
+    <!-- Main StyleSheet -->
+    <link rel="stylesheet" href="style.css">	
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="font-inter bg-black">
+
+    <!-- CURSOR GLOW -->
+  <div id="cursorGlow"
+    class="fixed w-[400px] h-[400px] rounded-full pointer-events-none 
+    bg-[radial-gradient(circle,_rgba(59,130,246,0.08)_0%,_transparent_70%)] 
+    transform -translate-x-1/2 -translate-y-1/2 
+    transition-opacity duration-300 z-0"></div>
+
+    <header class="relative overflow-hidden">
+        <div class="container">
+            <div class="absolute left-1/2 transform -translate-x-1/2 top-[4%] lg:top-0 w-[200vw] md:w-full">
+                <img class="w-[200vw] md:w-full" src="images/hero-overlay.png" alt="">
+            </div>
+        </div>
+        <!-- nav area -->
+        <nav class="header-nav-wrap  flex justify-center">
+            <div class="header-nav fixed w-full z-[999] top-3.5 sm:top-4 md:top-5 xl:top-7">
+                <div class="container w-full">
+                    <div class="nav-inner bg-[#36363633] rounded-4xl py-[7px] sm:py-[9px] px-4 md:px-[20px] flex items-center justify-between shadow-[0px_2px_4px_0px_rgba(0,0,0,0.25)] backdrop-blur-[10px]">
+                        <div data-aos="fade-right">
+                            <a href="/" class="gradient-text text-sm md:text-base font-bold">Club Captain</a>
+                        </div>
+    
+                        <div class="flex sm:grid grid-cols-2 gap-4 lg:gap-6 items-center" data-aos="fade-left">
+                            <div class="hidden w-full sm:flex items-center gap-1.5 md:gap-2 lg:gap-2.5 xl:gap-3">
+                                <a class="font-medium text-xs text-[#DBDBDB] hover:text-white hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center" href="#">Home</a>
+                                <a class="font-medium text-xs text-[#DBDBDB] hover:text-white hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center" href="#">Docs</a>
+                                <a class="font-medium text-xs text-[#DBDBDB] hover:text-white hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center" href="#">Support</a>
+                            </div>
+                            <div class="w-full">
+                                <a class="p-0.5 bg-white rounded-4xl font-medium text-xs text-white hover:transform hover:-translate-y-[1px] hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center gra-border min-w-[100px]" href="#">
+                                    <span class="w-full h-full block bg-[#0C0C0C] rounded-4xl py-[5px] md:py-[7px]">Login</span>
+                                </a>
+                            </div>
+
+                            <div class="flex items-center sm:hidden">
+                               <button class="cursor-pointer" command="show-modal" commandfor="drawer" aria-expanded="false"> 
+                                    <svg width="25.6" height="25.6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3 12H21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"></path>
+                                        <path d="M3 7H21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"></path>
+                                        <path d="M3 17H21" stroke="#fff" stroke-width="1.8" stroke-linecap="round"></path>
+                                    </svg>
+                               </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+         <!-- nav area -->
+    
+        <!-- Hero area -->
+        <section class="relative pt-[110px] md:pt-[130px] 2xxl:pt-[160px] overflow-hidden bg-gradient-to-t to-primary/25 from-transparent md:from-transparent md:to-transparent">
+
+            <!-- hero section -->
+            <div>
+                <div class="container">
+                    <div class="max-w-[768px] mx-auto text-center flex flex-col gap-4 md:gap-5 lg:gap-6">
+                        <h1 class="text-2xl md:text-3xl lg:text-4xl xl:text-[40px] text-white font-black tracking-[2%]" data-aos="fade-up">Ready to simplify club management?</h1>
+                        <div class="text-sm md:text-base lg:text-xl text-white font-extralight tracking-[2%]">
+                            <p data-aos="fade-up" data-aos-delay="100">Easily manage your clubs without hassel. <br> Save yourself all the headache and start today for free</p>
+                        </div>
+                        <div class="flex items-center justify-center gap-5 md:gap-9 xl:gap-12 pt-2 md:pt-3 lg:pt-4">
+                            <div class="max-w-[140px] sm:max-w-[168px] w-full" data-aos="fade-right">
+                                <a class="w-full p-0.5 bg-white rounded-4xl font-medium text-xs md:text-sm text-white hover:transform hover:-translate-y-[1px] hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center gra-border min-w-[100px]" href="#">
+                                    <span class="w-full h-full block bg-[#040006] sm:bg-[#240241] rounded-4xl py-[5px] md:py-[7px]">Get Started</span>
+                                </a>
+                            </div>
+                            <div data-aos="fade-left">
+                                <a href="#" class="flex items-center gap-1 md:gap-1.5 text-primary font-medium text-xs md:text-sm group text-white">
+                                    <span>More</span>
+                                    <span class="mt-[3px] group-hover:tranform group-hover:translate-x-[4px] transition duration-200">
+                                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M0.03215 6.37334L8.48009 6.17787L4.68429 10.1535L5.69554 11.102L11.1181 5.42259L5.43867 1.42895e-05L4.47237 0.994318L8.44798 4.79012L4.10178e-05 4.98558L0.03215 6.37334Z" fill="white"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- hero section -->
+
+            <div class="pt-[35px] md:pt-[100px] lg:pt-[110px] xl:pt-[120px]">
+                <!-- features area -->
+                 <div class="pt-8">
+                     <div class="container relative z-50">
+                         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 lg:gap-10 xl:gap-[80px]">
+    
+                             <!-- single card -->
+                             <div class="py-5 px-2.5 md:px-4 rounded-xl shadow-[0_2px_4px_0_#00000040] bg-[#36363648] sm:bg-[#36363633] hover:bg-[#42424246] flex flex-col gap-2.5 sm:gap-3 items-center h-full text-center transition duration-400" data-aos="fade-up">
+                                <div>
+                                    <img src="images/features-items01.svg" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="gradient-text text-shadow-[0_4px_8px_0_#0066FF40] font-semibold text-xs sm:text-sm md:text-base pt-1 md:pt-2.5">Easily manage your clubs</h3>
+                                </div>
+                                <div class="text-white text-[9px] sm:text-[10px] md:text-xs font-extralight">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis</p>
+                                </div>
+                             </div>
+                             <!-- single card -->
+                        
+                             <!-- single card -->
+                             <div class="py-5 px-2.5 md:px-4 rounded-xl shadow-[0_2px_4px_0_#00000040] bg-[#36363648] sm:bg-[#36363633] hover:bg-[#42424246] flex flex-col gap-2.5 sm:gap-3 items-center h-full text-center transition duration-400" data-aos="fade-up" data-aos-delay="100">
+                                <div>
+                                    <img src="images/features-items02.svg" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="gradient-text text-shadow-[0_4px_8px_0_#0066FF40] font-semibold text-xs sm:text-sm md:text-base pt-1 md:pt-2.5">Easy payments and billing management</h3>
+                                </div>
+                                <div class="text-white text-[9px] sm:text-[10px] md:text-xs font-extralight">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis</p>
+                                </div>
+                             </div>
+                             <!-- single card -->
+                        
+                             <!-- single card -->
+                             <div class="py-5 px-2.5 md:px-4 rounded-xl shadow-[0_2px_4px_0_#00000040] bg-[#36363648] sm:bg-[#36363633] hover:bg-[#42424246] flex flex-col gap-2.5 sm:gap-3 items-center h-full text-center transition duration-400" data-aos="fade-up" data-aos-delay="200">
+                                <div>
+                                    <img src="images/features-items03.svg" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="gradient-text text-shadow-[0_4px_8px_0_#0066FF40] font-semibold text-xs sm:text-sm md:text-base pt-1 md:pt-2.5">Custom API </h3>
+                                </div>
+                                <div class="text-white text-[9px] sm:text-[10px] md:text-xs font-extralight">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis</p>
+                                </div>
+                             </div>
+                             <!-- single card -->
+                        
+                             <!-- single card -->
+                             <div class="py-5 px-2.5 md:px-4 rounded-xl shadow-[0_2px_4px_0_#00000040] bg-[#36363648] sm:bg-[#36363633] hover:bg-[#42424246] flex flex-col gap-2.5 sm:gap-3 items-center h-full text-center transition duration-400" data-aos="fade-up" data-aos-delay="300">
+                                <div>
+                                    <img src="images/features-items04.svg" alt="">
+                                </div>
+                                <div>
+                                    <h3 class="gradient-text text-shadow-[0_4px_8px_0_#0066FF40] font-semibold text-xs sm:text-sm md:text-base pt-1 md:pt-2.5">Secure data storage</h3>
+                                </div>
+                                <div class="text-white text-[9px] sm:text-[10px] md:text-xs font-extralight">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis</p>
+                                </div>
+                             </div>
+                             <!-- single card -->
+                         </div>
+                     </div>
+                 </div>
+                <!-- features area -->
+            </div>
+        </section>
+        <!-- Hero area -->
+    </header>
+
+    <!-- sidebar area -->
+     <el-dialog>
+        <dialog id="drawer" aria-labelledby="drawer-title" class="fixed inset-0 size-auto max-h-none max-w-none overflow-hidden bg-transparent not-open:hidden backdrop:bg-transparent" style="right: var(--el-top-layer-scrollbar-offset, 0px);">
+            <el-dialog-backdrop class="absolute inset-0 bg-[#010b13a8] backdrop-blur-[5px] transition-opacity duration-400 ease-in-out data-closed:opacity-0" inert=""></el-dialog-backdrop>
+    
+            <div tabindex="0" class="absolute inset-0 pl-10 focus:outline-none sm:pl-16">
+                <el-dialog-panel class="group/dialog-panel relative ml-auto block h-full w-full max-w-[300px]
+                transform transition duration-500 ease-in-out
+                data-closed:translate-x-full sm:duration-700">
+                    <!-- Close button, show/hide based on slide-over state. -->
+                    <div class="absolute top-0 left-0 -ml-8 flex pt-4 pr-2 duration-400 ease-in-out group-data-closed/dialog-panel:opacity-0 sm:-ml-10 sm:pr-4">
+                        <button type="button" command="close" commandfor="drawer" class="relative rounded-md text-gray-300 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 cursor-pointer" aria-expanded="false">
+                            <span class="absolute -inset-2.5"></span>
+                            <span class="sr-only">Close panel</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+                                <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </button>
+                    </div>
+    
+                    <div class="relative flex h-full flex-col overflow-y-auto bg-dark-secondary py-6 shadow-xl border-1 border-white/10 bg-[#141920]/50 backdrop-blur-[20px] rounded-tl-xl rounded-bl-xl">
+    
+                        <div class="px-4 sm:px-6 flex items-center justify-between">
+                            <h2 id="drawer-title" class="text-sm font-semibold text-white">Menu</h2>
+                            <div>
+                               <a href="/" class="gradient-text text-[15px] md:text-base font-bold">Club Captain</a>
+                            </div>
+                        </div>
+    
+                        <div class="relative mt-6 flex-1 px-4 sm:px-6">
+    
+                            <div class="lg:hidden border-t border-slate-800 text-sm">
+
+                                <!-- Normal Links -->
+                                <div class="border-b border-slate-800">
+                                    <a href="#" class="block py-3 font-medium text-[#DBDBDB]">Home</a>
+                                </div>
+
+                                <div class="border-b border-slate-800">
+                                    <a href="#" class="block py-3 font-medium text-[#DBDBDB]">Docs</a>
+                                </div>
+                                <div class="border-b border-slate-800">
+                                    <a href="#" class="block py-3 font-medium text-[#DBDBDB]">Support</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </el-dialog-panel>
+            </div>
+        </dialog>
+    </el-dialog>
+     <!-- sidebar area -->
+
+     <main class="overflow-hidden">
+         <section class="relative z-[9]">
+            <div class="pt-[45px] md:pt-[100px] lg:pt-[116px] xl:pt-[150px] pb-[20px] md:pb-[65px] lg:pb-[100px]">
+                 <div class="container">
+                    <div class="absolute z-[-1] left-1/2 transform -translate-x-1/2 md:top-[-5%] lg:top-[-12%] xl:top-[-20%] xxl:top-[-35%] w-[200vw] md:w-full">
+                        <img class="w-[200vw] md:w-full" src="images/boxes-overlay.png" alt="">
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6 relative md:after:content-[''] after:absolute md:after:w-[3px] after:h-[108%] after:top-1/2 after:-translate-y-1/2 after:left-0 after:bg-gradient-to-t after:from-[#C679B5] after:to-[#6101FF] md:pl-5 lg:pl-8 xl:pl-10 xxl:pl-11 after:rounded-xl" data-aos="fade-up">
+                        <div class="bg-[#36363633] rounded-xl py-4 md:py-5.5 px-5 md:px-6 sm:min-h-[157px]" data-aos="fade-right">
+                            <h3 class="text-[#B080FF] font-bold text-sm pb-2 md:pb-2.5">GOOD FOR OWNERS OR MANAGERS</h3>
+                            <p class="text-sm md:text-base text-white">Manage and run your clubs, without the headache. Easily view members, sessions and payments all in once place</p>
+                        </div>
+                        <div class="bg-[#36363633] rounded-xl py-4 md:py-5.5 px-5 md:px-6 sm:min-h-[157px]" data-aos="fade-left">
+                            <h3 class="text-[#B080FF] font-bold text-sm pb-2 md:pb-2.5">DOESN’T BREAK THE BANK</h3>
+                            <p class="text-sm md:text-base text-white">With the core service being free, ClubCaptain is available for all clubs of any shape and size</p>
+                        </div>
+                        <div class="bg-[#36363633] rounded-xl py-4 md:py-5.5 px-5 md:px-6 sm:min-h-[157px]" data-aos="fade-right" data-aos-delay="150">
+                            <h3 class="text-[#B080FF] font-bold text-sm pb-2 md:pb-2.5">GOOD FOR MEMBERS</h3>
+                            <p class="text-sm md:text-base text-white">Manage all the clubs you are a part of, from one place. Manage sessions and payments faster, and focus on the fun</p>
+                        </div>
+                        <div class="bg-[#36363633] rounded-xl py-4 md:py-5.5 px-5 md:px-6 sm:min-h-[157px]" data-aos="fade-left" data-aos-delay="150">
+                            <h3 class="text-[#B080FF] font-bold text-sm pb-2 md:pb-2.5">GREAT SUPPORT</h3>
+                            <p class="text-sm md:text-base text-white">Not sure how to setup or use one of our features? Contact us, we are always happy to help :)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+         <!-- list area -->
+        <section class="relative z-[9]">
+            <div class="pt-[30px] md:pt-[80px] lg:pt-[116px] pb-[20px] md:pb-[65px] lg:pb-[100px]">
+                <div class="container">
+                    <div class="absolute z-[-1] left-[45%] xl:left-[60%] transform -translate-x-1/2 top-[-15%] xl:top-[-25%] xxl:top-[-20%] w-[200vw] md:w-full">
+                        <img class="w-[200vw] md:w-full max-w-[1300px]" src="images/list-overlay.png" alt="">
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-15 lg:gap-[120px] xl:gap-[200px] xxl:gap-[220px] relative md:after:content-[''] after:absolute md:after:w-[3px] after:h-[105%] after:top-1/2 after:-translate-1/2 after:left-1/2 after:bg-gradient-to-t after:from-[#C679B5] after:to-[#6101FF] after:rounded-xl" data-aos="fade-up">
+                        <!-- single list box -  -->
+                        <div class="bg-[#36363633] rounded-xl py-4 md:py-6 xl:py-7 px-5 md:px-6 xl:px-7 hover:bg-[#42424246] transition duration-300 sm:bg-[#36363633]" data-aos="fade-right">
+                            <h2 class="text-xl md:text-2xl lg:text-3xl xl:text-[32px] font-bold text-white text-center pb-5 md:pb-7 xl:pb-10">Made for clubs</h2>
+                            <ul class="flex flex-col gap-3 lg:gap-4 xl:gap-5">
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Easy</span> session management</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Easy</span> player management</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Easy</span> money management</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Easy.</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- single list box -  -->
+                        <div class="bg-[#36363633] rounded-xl py-4 md:py-6 xl:py-7 px-5 md:px-6 xl:px-7 hover:bg-[#42424246] transition duration-300 sm:bg-[#36363633]" data-aos="fade-left">
+                            <h2 class="text-xl md:text-2xl lg:text-3xl xl:text-[32px] font-bold text-white text-center pb-5 md:pb-7 xl:pb-10">Made for members</h2>
+                            <ul class="flex flex-col gap-3 lg:gap-4 xl:gap-5">
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Simple</span> to sign up</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Simple</span> to use</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Simple</span> to understand</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 xl:gap-3">
+                                    <svg class="transform scale-[0.8] md:scale-100" width="30" height="23" viewBox="0 0 30 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M29.0625 3.60938L25.4531 0L10.0313 15.416L3.60938 9L0 12.6094L10.0313 22.6406L29.0625 3.60938Z" fill="#B080FF"/>
+                                    </svg>
+                                    <span class="text-white text-base md:text-lg lg:text-xl xl:text-2xl"><span class="text-[#B080FF]">Simple.</span></span>
+                                </li>
+                               
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+         <!-- list area -->
+
+
+        <!-- Contact area -->
+        <section class="contact-area pt-[20px] md:pt-[70px] lg:pt-[100px] pb-[55px] md:pb-[95px] lg:pb-[120px] xl:pb-[160px] relative z-[9]">
+            <div class="container">
+                <div class="absolute z-[-1] left-[45%] xxl:left-[60%] transform -translate-x-1/2 xl:top-[-8%] xxl:top-[-12%] w-[200vw] md:w-full">
+                    <img class="w-[200vw] md:w-full max-w-[1500px]" src="images/contact-sec-overlay.png" alt="">
+                </div>
+               <div class="max-w-[850px] mx-auto text-center flex flex-col gap-4 md:gap-5 lg:gap-6">
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl xl:text-[40px] text-white font-black tracking-[2%]" data-aos="fade-up">Contact Us</h2>
+                    <div class="text-sm md:text-base lg:text-xl text-white font-extralight tracking-[2%]">
+                        <p data-aos="fade-up" data-aos-delay="150">Got a query or concern? Give us a message or phone call, and we will be happy to help :)</p>
+                    </div>
+                   <div class="pt-2 md:pt-3 lg:pt-4" data-aos="fade-up" data-aos-delay="300">
+                        <ul class="flex flex-col sm:flex-row items-center gap-3.5 md:gap-7 xl:gap-10 justify-center">
+                            <li>
+                                <a href="mailto:support@handrailsoftware.com" class="text-white text-sm md:text-base flex items-center gap-2.5 md:gap-3.5">
+                                    <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M2 3.00005L8.2 7.65C9.2667 8.45 10.7333 8.45 11.8 7.65L18 3" stroke="#6100FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M17 1H3C1.89543 1 1 1.89543 1 3V13C1 14.1046 1.89543 15 3 15H17C18.1046 15 19 14.1046 19 13V3C19 1.89543 18.1046 1 17 1Z" stroke="#6100FF" stroke-width="2" stroke-linecap="round"/>
+                                    </svg>
+                                    <span>support@handrailsoftware.com</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="tel:00000000000" class="text-white text-sm md:text-base flex items-center gap-2.5 md:gap-3.5">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 5.5C21 14.0604 14.0604 21 5.5 21C5.11378 21 4.73086 20.9859 4.35172 20.9581C3.91662 20.9262 3.69906 20.9103 3.50103 20.7963C3.33701 20.7019 3.18146 20.5345 3.09925 20.364C3 20.1582 3 19.9181 3 19.438V16.6207C3 16.2169 3 16.015 3.06645 15.842C3.12515 15.6891 3.22049 15.553 3.3441 15.4456C3.48403 15.324 3.67376 15.255 4.05321 15.117L7.26005 13.9509C7.70153 13.7904 7.92227 13.7101 8.1317 13.7237C8.31637 13.7357 8.49408 13.7988 8.64506 13.9058C8.81628 14.0271 8.93713 14.2285 9.17882 14.6314L10 16C12.6499 14.7999 14.7981 12.6489 16 10L14.6314 9.17882C14.2285 8.93713 14.0271 8.81628 13.9058 8.64506C13.7988 8.49408 13.7357 8.31637 13.7237 8.1317C13.7101 7.92227 13.7904 7.70153 13.9509 7.26005L15.117 4.05321C15.255 3.67376 15.324 3.48403 15.4456 3.3441C15.553 3.22049 15.6891 3.12515 15.842 3.06645C16.015 3 16.2169 3 16.6207 3H19.438C19.9181 3 20.1582 3 20.364 3.09925C20.5345 3.18146 20.7019 3.33701 20.7963 3.50103C20.9103 3.69907 20.9262 3.91662 20.9581 4.35173C20.9859 4.73086 21 5.11378 21 5.5Z" stroke="#6100FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>Phone Number</span>
+                                </a>
+                            </li>
+                        </ul>
+                   </div>
+                </div>
+
+                <div class="pt-[30px] md:pt-[75px] lg:pt-[110px]">
+                    <form action="#" class="max-w-[709px] mx-auto flex flex-col gap-4 md:gap-5.5 xl:gap-9">
+
+                        <div class="w-full p-0.5 bg-white rounded-md font-medium text-xs md:text-sm text-white hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center gra-border min-w-[100px]" data-aos="fade-up">
+                            <input class="outline-none w-full max-w-[709px] h-full block bg-[#040006] sm:bg-[#13092A] rounded-md py-3 md:py-4.5 px-4 md:px-5 xl:px-6 placeholder:text-white text-sm md:text-base lg:text-xl font-light" type="text" placeholder="Email address:" required>
+                        </div>
+
+                        <div class="w-full p-0.5 bg-white rounded-md font-medium text-xs md:text-sm text-white hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center gra-border min-w-[100px]" data-aos="fade-up" data-aos-delay="150">
+                            <input class="outline-none w-full max-w-[709px] h-full block bg-[#040006] sm:bg-[#13092A] rounded-md py-3 md:py-4.5 px-4 md:px-5 xl:px-6 placeholder:text-white text-sm md:text-base lg:text-xl font-light" type="text" placeholder="Title:">
+                        </div>
+
+                        <div class="w-full p-0.5 bg-white rounded-md font-medium text-xs md:text-sm text-white hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center gra-border-t min-w-[100px]" data-aos="fade-up" data-aos-delay="200">
+                            <textarea class="outline-none w-full max-w-[709px] h-full block bg-[#040006] sm:bg-[#13092A] rounded-md py-3 md:py-4.5 px-4 md:px-5 xl:px-6 placeholder:text-white text-sm md:text-base lg:text-xl font-light resize-none min-h-[130px] md:min-h-[160px] lg:min-he-[200px] xl:min-h-[250px] xxl:min-h-[280px]" placeholder="Content:"></textarea>
+                        </div>
+
+                        <div class="max-w-[150px] sm:max-w-[188px] w-full mx-auto" data-aos="fade-up" data-aos-delay="150">
+                            <button type="submit" class="cursor-pointer w-full p-0.5 bg-white rounded-4xl font-light text-white text-base md:text-lg lg:text-xl hover:transform hover:-translate-y-[1px] hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center gra-border min-w-[100px]">
+                                <span class="w-full h-full block bg-[#040A13] sm:bg-[#040A13] rounded-4xl py-2 md:py-3">Submit</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <!-- Contact area -->
+
+     </main>
+
+    <!-- footer area -->
+    <footer class="py-5 bg-primary bg-[#21023B]">
+        <div class="container">
+            <div class="flex flex-col-reverse sm:grid sm:grid-cols-2 gap-3 items-center">
+                <div>
+                    <p class="text-white text-xs md:text-sm font-semibold text-center sm:text-left">
+                     Copyright © <span id="year"></span> Handrail Software. All Rights Reserved.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 max-w-[300px] gap-2 md:gap-[15px] mx-auto sm:ml-auto">
+                    <div class="w-full">
+                        <a class="py-[7px] md:py-2 px-3 md:px-5 rounded-md bg-[#0A0019] font-semibold text-xs text-white hover:transform hover:-translate-y-[1px] hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center" href="#">Contact Us</a>
+                    </div>
+                    <div class="w-full">
+                        <a class="py-[7px] md:py-2 px-3 md:px-5 rounded-md bg-[#0A0019] font-semibold text-xs text-white hover:transform hover:-translate-y-[1px] hover:shadow-[0_3px_8px_rgba(0,0,0,0.24)] block transition duration-200 text-center" href="#">Terms of Service</a>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer area -->
+
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <!-- Tailwind scrip -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+
+    <!-- link of aos js -->
+	<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+    <!-- Custom Script -->
+    <script src="js/scripts.js"></script>
+
+    <a href="#" class="scrolltotop fixed shadow-[0_3px_8px_rgba(0,0,0,0.24)] right-[30px] bottom-[25px] hidden w-[38px] h-[38px] rounded-full bg-white items-center justify-center z-[999] transition-all duration-300 animate-top-up" style="opacity: 1; display: flex;">
+        <img class="absolute left-1/2 top-1/2 transform -translate-1/2" src="images/scrolltop-arrow.svg" alt="">
+    </a>
+    
+</body>
+</html>
